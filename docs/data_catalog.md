@@ -1,7 +1,24 @@
-# Data Dictionary for Gold Layer
+# Data Catalog for Gold Layer
 
 ## Overview
 The Gold Layer is the business-level data representation, structured to support analytical and reporting use cases. It consists of **dimension tables** and **fact tables** for specific business metrics.
+
+
+| Item           | Detail                                                        |
+|:---------------| :-------------------------------------------------------------|
+| Schema         | <mark>`gold`</mark>                                           |
+| Object Type    | Views built on top of the Silver layer                        |
+| Model          | Star schema (dimensional modeling)                            |
+| Source systems | CRM and ERP (via Silver)                                      |
+| Owner          | Lara Calleja                                                  |
+| Refresh        | Reflects the Silver layer; refreshed when the ETL load runs   | 
+
+### Lineage
+```
+Bronze (raw CRM / ERP) -> Silver (cleansed) -> Gold (star schema)
+```
+### Object Summary
+
 
 ---
 
